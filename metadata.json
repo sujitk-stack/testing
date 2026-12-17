@@ -1,0 +1,6 @@
+{
+  "name": "TalonBridge ATS",
+  "description": "Enterprise ATS job board posting automation with WXT Manifest V3 Chrome Extension, modular adapters, and manual recruiter sign-off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
